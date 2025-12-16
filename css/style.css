@@ -1,0 +1,58 @@
+:root{
+    --bg-color:#f8f9fa;
+    --text-color:#212529;
+    --btn-color:#66b2ff;
+    --dark-bg:#1f1f1f;
+}
+body{
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+.navbar{
+    background-color: var(--bg-color);
+}
+body.dark-mode{
+    background-color: var(--text-color);
+    color: var(--bg-color);
+}
+body.dark-mode .navbar{
+    background-color: var(--dark-bg);
+}
+
+body.dark-mode .navbar-brand , 
+body.dark-mode .nav-link{
+    color: var(--bg-color);
+}
+.navbar-brand,.nav-item{
+    color: var(--text-color);
+}
+.progress-container{
+    width: 75%;
+}
+footer{
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+body.dark-mode footer{
+    background-color: var(--dark-bg);
+    color: var(--bg-color);
+}
+body.dark-mode .btn{
+    background-color: var(--btn-color);
+    border-color: var(--btn-color);
+}
+.form-control{
+   margin: 20px 0;
+}
+
+body.dark-mode .card{
+    background-color: var(--dark-bg);
+    color: var(--bg-color);
+}
+body.dark-mode .form-control{
+    background-color: var(--dark-bg);
+    color: var(--bg-color);
+}
+body.dark-mode ::placeholder{
+    color: var(--bg-color);
+}
